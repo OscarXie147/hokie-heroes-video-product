@@ -1,78 +1,124 @@
 # Hokie Heroes Video Product
 
-**团队：12队 – WisdomTree | MGT 2204 | Final Product 2**
+**团队：12队 – WisdomTree | MGT 2204 | Final Product 2: 视频产品（预告片）**
+**截止日期：2026年4月29日**
 
-- - -
-
-## 项目状态：进行中
-
-**截止日期：2026年4月29日（第1-10组展示）**
-
-- - -
+---
 
 ## 角色：Elder Corvus（天空守护者）
 
-Elder Corvus 是一位 Magic/Spellcaster 超级英雄，也是隐居高峰部落的领袖。他通过神圣仪式获得能力，能够连接物质世界与精神领域。他的核心使命是保卫现实本身，担任维度间的哨兵。
+| 项目 | 内容 |
+|------|------|
+| 角色名称 | Elder Corvus |
+| 称号 | The Skyward Sentinel（天空守护者） |
+| 出版商目标 | Marvel Comics |
+| VT价值观 | Ut Prosim（That I May Serve） |
 
-- **出版商**：Marvel Comics
-- **商业问题**：叙事饱和与超级英雄疲劳
-- **战略定位**：Indigenous Futurism（本土未来主义）子神话
+---
 
-- - -
+## 文件清单与用途
 
-## 使用 Claude Code 协作
+### 视频制作专用文件
 
-本项目使用 Claude Code 进行 AI 辅助协作。
+| 文件 | 用途 | 下一步 |
+|------|------|--------|
+| `Video_Script_Team12_WisdomTree_v2.md` | **最终视频脚本**（已修改为流畅文本） | 用于配音录制 |
+| `Video_Storyboard_Prompts.md` | **视频分镜脚本**，含13个场景的摄像机、音频指示 | 用于视频拍摄/组装 |
+| `Image_Prompts_Elder_Corvus.md` | **AI图像生成提示词**（15+张图的生成指令） | 用于AI绘图工具生成视觉素材 |
 
-### 基本指令
+### 研究与文档
 
-```
-/Oscar 我需要你完成 [具体任务]
-```
+| 文件 | 用途 | 下一步 |
+|------|------|--------|
+| `Comic_Ages_Canon_Documentation_Team12.md` | 漫画时代历史研究（Golden/Silver/Bronze/Modern Ages） | 已在脚本中引用 |
+| `Hokie Hero Poster.md` | 角色海报文档（服装设计、起源故事） | 参考用 |
+| `WisdomTree_Team12_Revised_Draft.md` | Rollout Plan草稿（市场分析、发布策略） | 参考用 |
 
-### 团队成员如何协作
+### 进度追踪
 
-```bash
-# 克隆仓库
-git clone https://github.com/OscarXie147/hokie-heroes-video-product.git
+| 文件 | 用途 |
+|------|------|
+| `Video_Production_Progress_CN.md` | 实时进度追踪（中文） |
 
-# 查看进度
-cat Video_Production_Progress_CN.md
+---
 
-# 完成某部分后通知 Oscar
-/Oscar 我已经完成了配音录制
-```
+## 剩余任务（未完成）
 
-### 当你完成工作后
+| 任务 | 负责 | 状态 |
+|------|------|------|
+| AI图像生成 | Oscar | ⏳ 待开始 |
+| 配音录制 | 待定 | ⏳ 待开始 |
+| 视频剪辑合成 | Muxuan | ⏳ 待开始 |
 
-请告知 Claude Code 你完成了哪部分工作，他会帮你：
-1. 更新进度文件
-2. 生成下一步任务建议
-3. 通知相关团队成员
-
-- - -
-
-## 主要来源（6个）
-
-1. **VT学生调查**（主要研究）— 数据收集于4/17截止
-2. **Fortune Business Insights** (2025) — 漫画市场规模分析
-3. **UCLA/UC** (2021) — 好莱坞多元报告
-4. **Hammonds, K.** (2021) — 超级英雄的全球化
-5. **Magaña, I.** (2026) — 超级英雄领域语言
-6. **Wright, B. W.** (2001) — 漫画国家
-
-- - -
+---
 
 ## 团队分工
 
 | 任务 | 负责人 |
 |------|--------|
+| AI图像生成 | Oscar |
+| 视频剪辑 | Muxuan |
+| 配音录制 | 待定 |
 | 整体协调 | Kyle |
-| 视觉设计 / AI图像 | Oscar |
-| 脚本 / Rollout Plan | Jingqi |
-| 调查数据分析 | Muxuan |
-| 调查工具开发 | Junyao |
 
-- - -
+---
+
+## 视频要求 Checklist
+
+- [ ] 1-2分钟现场团队/项目介绍（充满激情）
+- [ ] 视觉展示Elder Corvus
+- [ ] 清晰讲述起源故事
+- [ ] 解释更广泛受众吸引力
+- [ ] 说明对漫画未来的意义
+- [ ] **历史链接到全部四个漫画时代**（Golden/Silver/Bronze/Modern）
+- [ ] 创意storytelling与流畅度
+- [ ] 所有团队成员credits
+- [ ] 结尾引用来源（6个）
+- [ ] 至少5个主要来源
+
+---
+
+## 如何使用这些文件
+
+### 步骤1：生成AI图像
+1. 打开 `Image_Prompts_Elder_Corvus.md`
+2. 选择需要的提示词（如"角色全身渲染"）
+3. 在Midjourney/DALL-E等工具中生成
+4. 保存PNG格式
+
+### 步骤2：录制配音
+1. 打开 `Video_Script_Team12_WisdomTree_v2.md`
+2. 朗读脚本内容（4:30时长）
+3. 录制为MP3/WAV格式
+
+### 步骤3：组装视频
+1. 打开 `Video_Storyboard_Prompts.md`
+2. 按13个场景顺序组装
+3. 加入背景音乐（Pixabay免版税音乐）
+4. 导出最终视频
+
+---
+
+## 主要来源
+
+1. VT学生调查（主要研究）— 4/17截止
+2. Fortune Business Insights (2025)
+3. UCLA/UC (2021) — 好莱坞多元报告
+4. Hammonds, K. (2021)
+5. Magaña, I. (2026)
+6. Wright, B. W. (2001)
+
+---
+
+## 协作指示
+
+完成工作后，告诉 Oscar：
+```
+/Oscar 我已经完成了 [任务名称]
+```
+
+Oscar会帮你更新进度文件并给出下一步建议。
+
+---
 
 *由 Claude Code 维护 | Team 12 WisdomTree*
